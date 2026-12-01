@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "characters": {
+    "captainamerica": "captain-america.webp",
+    "greenlantern": "green-lantern-hal-jordan.webp",
+    "scarletwitch": "scarlet-witch.webp",
+    "spawn": "spawn.webp",
+    "witchblade": "witchblade.webp",
+    "wolverine": "wolverine.webp"
+  }
+}
